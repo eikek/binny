@@ -6,7 +6,7 @@ object Dependencies {
   val h2Version = "2.4.240"
   val munitVersion = "0.7.29"
   val munitCatsEffectVersion = "1.0.7"
-  val mariaDbVersion = "3.5.6"
+  val mariaDbVersion = "3.5.7"
   val postgresVersion = "42.7.8"
   val slf4jVersion = "2.0.17"
   val tikaVersion = "3.2.3"
